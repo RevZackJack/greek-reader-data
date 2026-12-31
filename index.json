@@ -1,263 +1,81 @@
 {
   "texts": [
     {
-      "id": "perseus_tlg0003.tlg001.perseus-grc1.1.tb",
-      "title": "tlg0003.tlg001.perseus-grc1.1.tb",
-      "dialect": "classical",
-      "sentence_count": 942,
-      "file": "texts/perseus_tlg0003.tlg001.perseus-grc1.1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0007.tlg004.perseus-grc1.tb",
-      "title": "tlg0007.tlg004.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 434,
-      "file": "texts/perseus_tlg0007.tlg004.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0007.tlg015.perseus-grc1.tb",
-      "title": "tlg0007.tlg015.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 431,
-      "file": "texts/perseus_tlg0007.tlg015.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0008.tlg001.perseus-grc1.12.tb",
-      "title": "tlg0008.tlg001.perseus-grc1.12.tb",
-      "dialect": "classical",
-      "sentence_count": 1050,
-      "file": "texts/perseus_tlg0008.tlg001.perseus-grc1.12.tb.json"
-    },
-    {
-      "id": "perseus_tlg0008.tlg001.perseus-grc1.13.tb",
-      "title": "tlg0008.tlg001.perseus-grc1.13.tb",
-      "dialect": "classical",
-      "sentence_count": 1475,
-      "file": "texts/perseus_tlg0008.tlg001.perseus-grc1.13.tb.json"
-    },
-    {
-      "id": "perseus_tlg0011.tlg001.perseus-grc2.tb",
-      "title": "tlg0011.tlg001.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 669,
-      "file": "texts/perseus_tlg0011.tlg001.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0011.tlg002.perseus-grc2.tb",
-      "title": "tlg0011.tlg002.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 687,
-      "file": "texts/perseus_tlg0011.tlg002.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0011.tlg003.perseus-grc1.tb",
-      "title": "tlg0011.tlg003.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 785,
-      "file": "texts/perseus_tlg0011.tlg003.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0011.tlg004.perseus-grc1.tb",
-      "title": "tlg0011.tlg004.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 931,
-      "file": "texts/perseus_tlg0011.tlg004.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0011.tlg005.perseus-grc2.tb",
-      "title": "tlg0011.tlg005.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 929,
-      "file": "texts/perseus_tlg0011.tlg005.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0012.tlg001.perseus-grc1.tb",
-      "title": "tlg0012.tlg001.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 8415,
-      "file": "texts/perseus_tlg0012.tlg001.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0012.tlg002.perseus-grc1.tb",
-      "title": "tlg0012.tlg002.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 6723,
-      "file": "texts/perseus_tlg0012.tlg002.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0013.tlg002.perseus-grc1.tb",
-      "title": "tlg0013.tlg002.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 255,
-      "file": "texts/perseus_tlg0013.tlg002.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0016.tlg001.perseus-grc1.1.tb",
-      "title": "tlg0016.tlg001.perseus-grc1.1.tb",
-      "dialect": "classical",
-      "sentence_count": 1555,
-      "file": "texts/perseus_tlg0016.tlg001.perseus-grc1.1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0020.tlg001.perseus-grc1.tb",
-      "title": "tlg0020.tlg001.perseus-grc1.tb",
-      "dialect": "classical",
+      "id": "nt_1cor",
+      "title": "1 Corinthians",
+      "dialect": "koine",
       "sentence_count": 437,
-      "file": "texts/perseus_tlg0020.tlg001.perseus-grc1.tb.json"
+      "file": "texts/nt_1cor.json"
     },
     {
-      "id": "perseus_tlg0020.tlg002.perseus-grc1.tb",
-      "title": "tlg0020.tlg002.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 491,
-      "file": "texts/perseus_tlg0020.tlg002.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0020.tlg003.perseus-grc1.tb",
-      "title": "tlg0020.tlg003.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 255,
-      "file": "texts/perseus_tlg0020.tlg003.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0059.tlg001.perseus-grc1.tb",
-      "title": "tlg0059.tlg001.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 426,
-      "file": "texts/perseus_tlg0059.tlg001.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0060.tlg001.perseus-grc3.11.tb",
-      "title": "tlg0060.tlg001.perseus-grc3.11.tb",
-      "dialect": "classical",
-      "sentence_count": 991,
-      "file": "texts/perseus_tlg0060.tlg001.perseus-grc3.11.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg001.perseus-grc2.tb",
-      "title": "tlg0085.tlg001.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 529,
-      "file": "texts/perseus_tlg0085.tlg001.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg002.perseus-grc2.tb",
-      "title": "tlg0085.tlg002.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 480,
-      "file": "texts/perseus_tlg0085.tlg002.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg003.perseus-grc2.tb",
-      "title": "tlg0085.tlg003.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 590,
-      "file": "texts/perseus_tlg0085.tlg003.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg004.perseus-grc2.tb",
-      "title": "tlg0085.tlg004.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 515,
-      "file": "texts/perseus_tlg0085.tlg004.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg005.perseus-grc1.tb",
-      "title": "tlg0085.tlg005.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 814,
-      "file": "texts/perseus_tlg0085.tlg005.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg006.perseus-grc2.tb",
-      "title": "tlg0085.tlg006.perseus-grc2.tb",
-      "dialect": "classical",
-      "sentence_count": 504,
-      "file": "texts/perseus_tlg0085.tlg006.perseus-grc2.tb.json"
-    },
-    {
-      "id": "perseus_tlg0085.tlg007.perseus-grc1.tb",
-      "title": "tlg0085.tlg007.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 526,
-      "file": "texts/perseus_tlg0085.tlg007.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0096.tlg002.opp-grc2.1-53.tb",
-      "title": "tlg0096.tlg002.opp-grc2.1-53.tb",
-      "dialect": "classical",
-      "sentence_count": 366,
-      "file": "texts/perseus_tlg0096.tlg002.opp-grc2.1-53.tb.json"
-    },
-    {
-      "id": "perseus_tlg0540.tlg001.perseus-grc1.tb",
-      "title": "tlg0540.tlg001.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 134,
-      "file": "texts/perseus_tlg0540.tlg001.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0540.tlg014.perseus-grc1.tb",
-      "title": "tlg0540.tlg014.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 101,
-      "file": "texts/perseus_tlg0540.tlg014.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0540.tlg015.perseus-grc1.tb",
-      "title": "tlg0540.tlg015.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 17,
-      "file": "texts/perseus_tlg0540.tlg015.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0540.tlg023.perseus-grc1.tb",
-      "title": "tlg0540.tlg023.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 46,
-      "file": "texts/perseus_tlg0540.tlg023.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0543.tlg001.perseus-grc1.tb",
-      "title": "tlg0543.tlg001.perseus-grc1.tb",
-      "dialect": "classical",
-      "sentence_count": 1001,
-      "file": "texts/perseus_tlg0543.tlg001.perseus-grc1.tb.json"
-    },
-    {
-      "id": "perseus_tlg0548.tlg001.perseus-grc1.1.1.1-1.4.1.tb",
-      "title": "tlg0548.tlg001.perseus-grc1.1.1.1-1.4.1.tb",
-      "dialect": "classical",
-      "sentence_count": 51,
-      "file": "texts/perseus_tlg0548.tlg001.perseus-grc1.1.1.1-1.4.1.tb.json"
-    },
-    {
-      "id": "nt_matt",
-      "title": "Matt",
+      "id": "nt_1john",
+      "title": "1 John",
       "dialect": "koine",
-      "sentence_count": 1068,
-      "file": "texts/nt_matt.json"
+      "sentence_count": 105,
+      "file": "texts/nt_1john.json"
     },
     {
-      "id": "nt_mark",
-      "title": "Mark",
+      "id": "nt_1pet",
+      "title": "1 Peter",
       "dialect": "koine",
-      "sentence_count": 674,
-      "file": "texts/nt_mark.json"
+      "sentence_count": 105,
+      "file": "texts/nt_1pet.json"
     },
     {
-      "id": "nt_luke",
-      "title": "Luke",
+      "id": "nt_1thess",
+      "title": "1 Thessalonians",
       "dialect": "koine",
-      "sentence_count": 1149,
-      "file": "texts/nt_luke.json"
+      "sentence_count": 89,
+      "file": "texts/nt_1thess.json"
     },
     {
-      "id": "nt_john",
-      "title": "John",
+      "id": "nt_1tim",
+      "title": "1 Timothy",
       "dialect": "koine",
-      "sentence_count": 879,
-      "file": "texts/nt_john.json"
+      "sentence_count": 113,
+      "file": "texts/nt_1tim.json"
+    },
+    {
+      "id": "nt_2cor",
+      "title": "2 Corinthians",
+      "dialect": "koine",
+      "sentence_count": 256,
+      "file": "texts/nt_2cor.json"
+    },
+    {
+      "id": "nt_2john",
+      "title": "2 John",
+      "dialect": "koine",
+      "sentence_count": 13,
+      "file": "texts/nt_2john.json"
+    },
+    {
+      "id": "nt_2pet",
+      "title": "2 Peter",
+      "dialect": "koine",
+      "sentence_count": 61,
+      "file": "texts/nt_2pet.json"
+    },
+    {
+      "id": "nt_2thess",
+      "title": "2 Thessalonians",
+      "dialect": "koine",
+      "sentence_count": 47,
+      "file": "texts/nt_2thess.json"
+    },
+    {
+      "id": "nt_2tim",
+      "title": "2 Timothy",
+      "dialect": "koine",
+      "sentence_count": 83,
+      "file": "texts/nt_2tim.json"
+    },
+    {
+      "id": "nt_3john",
+      "title": "3 John",
+      "dialect": "koine",
+      "sentence_count": 15,
+      "file": "texts/nt_3john.json"
     },
     {
       "id": "nt_acts",
@@ -267,144 +85,284 @@
       "file": "texts/nt_acts.json"
     },
     {
-      "id": "nt_rom",
-      "title": "Rom",
-      "dialect": "koine",
-      "sentence_count": 432,
-      "file": "texts/nt_rom.json"
+      "id": "perseus_tlg0085.tlg005.perseus-grc1.tb",
+      "title": "Aeschylus — Agamemnon",
+      "dialect": "classical",
+      "sentence_count": 814,
+      "file": "texts/perseus_tlg0085.tlg005.perseus-grc1.tb.json"
     },
     {
-      "id": "nt_1cor",
-      "title": "1Cor",
-      "dialect": "koine",
-      "sentence_count": 437,
-      "file": "texts/nt_1cor.json"
+      "id": "perseus_tlg0085.tlg007.perseus-grc1.tb",
+      "title": "Aeschylus — Eumenides",
+      "dialect": "classical",
+      "sentence_count": 526,
+      "file": "texts/perseus_tlg0085.tlg007.perseus-grc1.tb.json"
     },
     {
-      "id": "nt_2cor",
-      "title": "2Cor",
-      "dialect": "koine",
-      "sentence_count": 256,
-      "file": "texts/nt_2cor.json"
+      "id": "perseus_tlg0085.tlg006.perseus-grc2.tb",
+      "title": "Aeschylus — Libation Bearers",
+      "dialect": "classical",
+      "sentence_count": 504,
+      "file": "texts/perseus_tlg0085.tlg006.perseus-grc2.tb.json"
     },
     {
-      "id": "nt_gal",
-      "title": "Gal",
-      "dialect": "koine",
-      "sentence_count": 149,
-      "file": "texts/nt_gal.json"
+      "id": "perseus_tlg0085.tlg002.perseus-grc2.tb",
+      "title": "Aeschylus — Persians",
+      "dialect": "classical",
+      "sentence_count": 480,
+      "file": "texts/perseus_tlg0085.tlg002.perseus-grc2.tb.json"
     },
     {
-      "id": "nt_eph",
-      "title": "Eph",
-      "dialect": "koine",
-      "sentence_count": 155,
-      "file": "texts/nt_eph.json"
+      "id": "perseus_tlg0085.tlg003.perseus-grc2.tb",
+      "title": "Aeschylus — Prometheus Bound",
+      "dialect": "classical",
+      "sentence_count": 590,
+      "file": "texts/perseus_tlg0085.tlg003.perseus-grc2.tb.json"
     },
     {
-      "id": "nt_phil",
-      "title": "Phil",
+      "id": "perseus_tlg0085.tlg004.perseus-grc2.tb",
+      "title": "Aeschylus — Seven Against Thebes",
+      "dialect": "classical",
+      "sentence_count": 515,
+      "file": "texts/perseus_tlg0085.tlg004.perseus-grc2.tb.json"
+    },
+    {
+      "id": "perseus_tlg0085.tlg001.perseus-grc2.tb",
+      "title": "Aeschylus — Suppliants",
+      "dialect": "classical",
+      "sentence_count": 529,
+      "file": "texts/perseus_tlg0085.tlg001.perseus-grc2.tb.json"
+    },
+    {
+      "id": "perseus_tlg0096.tlg002.opp-grc2.1-53.tb",
+      "title": "Aesop — Fables",
+      "dialect": "classical",
+      "sentence_count": 366,
+      "file": "texts/perseus_tlg0096.tlg002.opp-grc2.1-53.tb.json"
+    },
+    {
+      "id": "perseus_tlg0008.tlg001.perseus-grc1.12.tb",
+      "title": "Athenaeus — Deipnosophistae (Book 12)",
+      "dialect": "classical",
+      "sentence_count": 1050,
+      "file": "texts/perseus_tlg0008.tlg001.perseus-grc1.12.tb.json"
+    },
+    {
+      "id": "perseus_tlg0008.tlg001.perseus-grc1.13.tb",
+      "title": "Athenaeus — Deipnosophistae (Book 13)",
+      "dialect": "classical",
+      "sentence_count": 1475,
+      "file": "texts/perseus_tlg0008.tlg001.perseus-grc1.13.tb.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg004.1st1K-grc1",
+      "title": "Clement of Rome — Contestatio [Sp.]",
       "dialect": "koine",
-      "sentence_count": 104,
-      "file": "texts/nt_phil.json"
+      "sentence_count": 34,
+      "file": "texts/first1k_tlg1271.tlg004.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg005.1st1K-grc1",
+      "title": "Clement of Rome — Epistula Clementis ad Jacobum [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 136,
+      "file": "texts/first1k_tlg1271.tlg005.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg001.1st1K-grc1",
+      "title": "Clement of Rome — Epistula I ad Corinthios",
+      "dialect": "koine",
+      "sentence_count": 766,
+      "file": "texts/first1k_tlg1271.tlg001.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg002.1st1K-grc1",
+      "title": "Clement of Rome — Epistula II ad Corinthios",
+      "dialect": "koine",
+      "sentence_count": 230,
+      "file": "texts/first1k_tlg1271.tlg002.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg003.1st1K-grc1",
+      "title": "Clement of Rome — Epistula Petri ad Jacobum [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 24,
+      "file": "texts/first1k_tlg1271.tlg003.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg010.1st1K-grc1",
+      "title": "Clement of Rome — Epistulae de virginitate [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 175,
+      "file": "texts/first1k_tlg1271.tlg010.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg006.1st1K-grc1",
+      "title": "Clement of Rome — Homiliae [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 4079,
+      "file": "texts/first1k_tlg1271.tlg006.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg011.1st1K-grc1",
+      "title": "Clement of Rome — Pseudo‑Clementina (epitome altera auctore Symeone Metaphrasta) [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 1478,
+      "file": "texts/first1k_tlg1271.tlg011.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1271.tlg012.1st1K-grc1",
+      "title": "Clement of Rome — Pseudo‑Clementina (epitome de gestis Petri praemetaphrastica) [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 1673,
+      "file": "texts/first1k_tlg1271.tlg012.1st1K-grc1.json"
     },
     {
       "id": "nt_col",
-      "title": "Col",
+      "title": "Colossians",
       "dialect": "koine",
       "sentence_count": 95,
       "file": "texts/nt_col.json"
     },
     {
-      "id": "nt_1thess",
-      "title": "1Thess",
+      "id": "first1k_tlg1311.tlg001.1st1K-grc1",
+      "title": "Didache XII Apostolorum",
       "dialect": "koine",
-      "sentence_count": 89,
-      "file": "texts/nt_1thess.json"
+      "sentence_count": 201,
+      "file": "texts/first1k_tlg1311.tlg001.1st1K-grc1.json"
     },
     {
-      "id": "nt_2thess",
-      "title": "2Thess",
-      "dialect": "koine",
-      "sentence_count": 47,
-      "file": "texts/nt_2thess.json"
+      "id": "perseus_tlg0060.tlg001.perseus-grc3.11.tb",
+      "title": "Diodorus Siculus — Library of History (Book 11)",
+      "dialect": "classical",
+      "sentence_count": 991,
+      "file": "texts/perseus_tlg0060.tlg001.perseus-grc3.11.tb.json"
     },
     {
-      "id": "nt_1tim",
-      "title": "1Tim",
+      "id": "nt_eph",
+      "title": "Ephesians",
       "dialect": "koine",
-      "sentence_count": 113,
-      "file": "texts/nt_1tim.json"
+      "sentence_count": 155,
+      "file": "texts/nt_eph.json"
     },
     {
-      "id": "nt_2tim",
-      "title": "2Tim",
+      "id": "first1k_tlg0557.tlg004.1st1K-grc1",
+      "title": "Epictetus — Gnomologium Epicteteum (e Stobaei libris 1-2)",
       "dialect": "koine",
-      "sentence_count": 83,
-      "file": "texts/nt_2tim.json"
+      "sentence_count": 36,
+      "file": "texts/first1k_tlg0557.tlg004.1st1K-grc1.json"
     },
     {
-      "id": "nt_titus",
-      "title": "Titus",
+      "id": "first1k_tlg0557.tlg005.1st1K-grc1",
+      "title": "Epictetus — Gnomologium Epicteteum (e Stobaei libris 3‑4)",
       "dialect": "koine",
-      "sentence_count": 46,
-      "file": "texts/nt_titus.json"
+      "sentence_count": 245,
+      "file": "texts/first1k_tlg0557.tlg005.1st1K-grc1.json"
     },
     {
-      "id": "nt_phlm",
-      "title": "Phlm",
+      "id": "first1k_tlg1216.tlg001.opp-grc1",
+      "title": "Epistle of Barnabas — Barnabae epistula",
       "dialect": "koine",
-      "sentence_count": 25,
-      "file": "texts/nt_phlm.json"
+      "sentence_count": 597,
+      "file": "texts/first1k_tlg1216.tlg001.opp-grc1.json"
+    },
+    {
+      "id": "first1k_tlg0646.tlg004.1st1K-grc1",
+      "title": "Epistle to Diognetus — Epistula ad Diognetum",
+      "dialect": "koine",
+      "sentence_count": 170,
+      "file": "texts/first1k_tlg0646.tlg004.1st1K-grc1.json"
+    },
+    {
+      "id": "nt_gal",
+      "title": "Galatians",
+      "dialect": "koine",
+      "sentence_count": 149,
+      "file": "texts/nt_gal.json"
     },
     {
       "id": "nt_heb",
-      "title": "Heb",
+      "title": "Hebrews",
       "dialect": "koine",
       "sentence_count": 303,
       "file": "texts/nt_heb.json"
     },
     {
+      "id": "perseus_tlg0016.tlg001.perseus-grc1.1.tb",
+      "title": "Herodotus — Histories (Book 1)",
+      "dialect": "classical",
+      "sentence_count": 1555,
+      "file": "texts/perseus_tlg0016.tlg001.perseus-grc1.1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0020.tlg003.perseus-grc1.tb",
+      "title": "Hesiod — Shield of Heracles",
+      "dialect": "classical",
+      "sentence_count": 255,
+      "file": "texts/perseus_tlg0020.tlg003.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0020.tlg001.perseus-grc1.tb",
+      "title": "Hesiod — Theogony",
+      "dialect": "classical",
+      "sentence_count": 437,
+      "file": "texts/perseus_tlg0020.tlg001.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0020.tlg002.perseus-grc1.tb",
+      "title": "Hesiod — Works and Days",
+      "dialect": "classical",
+      "sentence_count": 491,
+      "file": "texts/perseus_tlg0020.tlg002.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0012.tlg001.perseus-grc1.tb",
+      "title": "Homer — Iliad",
+      "dialect": "classical",
+      "sentence_count": 8415,
+      "file": "texts/perseus_tlg0012.tlg001.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0012.tlg002.perseus-grc1.tb",
+      "title": "Homer — Odyssey",
+      "dialect": "classical",
+      "sentence_count": 6723,
+      "file": "texts/perseus_tlg0012.tlg002.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0013.tlg002.perseus-grc1.tb",
+      "title": "Homeric Hymns — To Demeter",
+      "dialect": "classical",
+      "sentence_count": 255,
+      "file": "texts/perseus_tlg0013.tlg002.perseus-grc1.tb.json"
+    },
+    {
+      "id": "first1k_tlg1443.tlg002.1st1K-grc1",
+      "title": "Ignatius of Antioch — Epistulae interpolatae et epistulae suppositiciae (recensio longior) [Sp.]",
+      "dialect": "koine",
+      "sentence_count": 1767,
+      "file": "texts/first1k_tlg1443.tlg002.1st1K-grc1.json"
+    },
+    {
+      "id": "first1k_tlg1443.tlg001.1st1K-grc1",
+      "title": "Ignatius of Antioch — Epistulae vii genuinae",
+      "dialect": "koine",
+      "sentence_count": 552,
+      "file": "texts/first1k_tlg1443.tlg001.1st1K-grc1.json"
+    },
+    {
       "id": "nt_jas",
-      "title": "Jas",
+      "title": "James",
       "dialect": "koine",
       "sentence_count": 108,
       "file": "texts/nt_jas.json"
     },
     {
-      "id": "nt_1pet",
-      "title": "1Pet",
+      "id": "nt_john",
+      "title": "John",
       "dialect": "koine",
-      "sentence_count": 105,
-      "file": "texts/nt_1pet.json"
-    },
-    {
-      "id": "nt_2pet",
-      "title": "2Pet",
-      "dialect": "koine",
-      "sentence_count": 61,
-      "file": "texts/nt_2pet.json"
-    },
-    {
-      "id": "nt_1john",
-      "title": "1John",
-      "dialect": "koine",
-      "sentence_count": 105,
-      "file": "texts/nt_1john.json"
-    },
-    {
-      "id": "nt_2john",
-      "title": "2John",
-      "dialect": "koine",
-      "sentence_count": 13,
-      "file": "texts/nt_2john.json"
-    },
-    {
-      "id": "nt_3john",
-      "title": "3John",
-      "dialect": "koine",
-      "sentence_count": 15,
-      "file": "texts/nt_3john.json"
+      "sentence_count": 879,
+      "file": "texts/nt_john.json"
     },
     {
       "id": "nt_jude",
@@ -414,158 +372,200 @@
       "file": "texts/nt_jude.json"
     },
     {
-      "id": "nt_rev",
-      "title": "Rev",
-      "dialect": "koine",
-      "sentence_count": 405,
-      "file": "texts/nt_rev.json"
-    },
-    {
-      "id": "first1k_tlg1311.tlg001.1st1K-grc1",
-      "title": "Didache (tlg1311.tlg001.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 201,
-      "file": "texts/first1k_tlg1311.tlg001.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg001.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg001.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 766,
-      "file": "texts/first1k_tlg1271.tlg001.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg002.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg002.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 230,
-      "file": "texts/first1k_tlg1271.tlg002.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg003.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg003.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 24,
-      "file": "texts/first1k_tlg1271.tlg003.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg004.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg004.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 34,
-      "file": "texts/first1k_tlg1271.tlg004.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg005.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg005.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 136,
-      "file": "texts/first1k_tlg1271.tlg005.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg006.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg006.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 4079,
-      "file": "texts/first1k_tlg1271.tlg006.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg010.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg010.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 175,
-      "file": "texts/first1k_tlg1271.tlg010.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg011.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg011.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 1478,
-      "file": "texts/first1k_tlg1271.tlg011.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1271.tlg012.1st1K-grc1",
-      "title": "Clement of Rome (tlg1271.tlg012.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 1673,
-      "file": "texts/first1k_tlg1271.tlg012.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1443.tlg001.1st1K-grc1",
-      "title": "Ignatius of Antioch (tlg1443.tlg001.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 552,
-      "file": "texts/first1k_tlg1443.tlg001.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1443.tlg002.1st1K-grc1",
-      "title": "Ignatius of Antioch (tlg1443.tlg002.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 1767,
-      "file": "texts/first1k_tlg1443.tlg002.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1622.tlg001.1st1K-grc1",
-      "title": "Polycarp (tlg1622.tlg001.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 115,
-      "file": "texts/first1k_tlg1622.tlg001.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1216.tlg001.opp-grc1",
-      "title": "Epistle of Barnabas (tlg1216.tlg001.opp-grc1)",
-      "dialect": "koine",
-      "sentence_count": 597,
-      "file": "texts/first1k_tlg1216.tlg001.opp-grc1.json"
-    },
-    {
-      "id": "first1k_tlg1419.tlg001.1st1K-grc1",
-      "title": "Shepherd of Hermas (tlg1419.tlg001.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 2263,
-      "file": "texts/first1k_tlg1419.tlg001.1st1K-grc1.json"
-    },
-    {
-      "id": "first1k_tlg0646.tlg004.1st1K-grc1",
-      "title": "Epistle to Diognetus (tlg0646.tlg004.1st1K-grc1)",
-      "dialect": "koine",
-      "sentence_count": 170,
-      "file": "texts/first1k_tlg0646.tlg004.1st1K-grc1.json"
-    },
-    {
       "id": "first1k_tlg0645.tlg001.1st1K-grc1",
-      "title": "Justin Martyr (tlg0645.tlg001.1st1K-grc1)",
+      "title": "Justin Martyr — Apologia I",
       "dialect": "koine",
       "sentence_count": 788,
       "file": "texts/first1k_tlg0645.tlg001.1st1K-grc1.json"
     },
     {
       "id": "first1k_tlg0645.tlg002.perseus-grc2",
-      "title": "Justin Martyr (tlg0645.tlg002.perseus-grc2)",
+      "title": "Justin Martyr — Apologia secunda",
       "dialect": "koine",
       "sentence_count": 139,
       "file": "texts/first1k_tlg0645.tlg002.perseus-grc2.json"
     },
     {
       "id": "first1k_tlg0645.tlg003.perseus-grc2",
-      "title": "Justin Martyr (tlg0645.tlg003.perseus-grc2)",
+      "title": "Justin Martyr — Dialogue with Trypho",
       "dialect": "koine",
       "sentence_count": 3756,
       "file": "texts/first1k_tlg0645.tlg003.perseus-grc2.json"
     },
     {
-      "id": "first1k_tlg0557.tlg004.1st1K-grc1",
-      "title": "Epictetus (tlg0557.tlg004.1st1K-grc1)",
+      "id": "nt_luke",
+      "title": "Luke",
       "dialect": "koine",
-      "sentence_count": 36,
-      "file": "texts/first1k_tlg0557.tlg004.1st1K-grc1.json"
+      "sentence_count": 1149,
+      "file": "texts/nt_luke.json"
     },
     {
-      "id": "first1k_tlg0557.tlg005.1st1K-grc1",
-      "title": "Epictetus (tlg0557.tlg005.1st1K-grc1)",
+      "id": "perseus_tlg0540.tlg014.perseus-grc1.tb",
+      "title": "Lysias — Against Alcibiades 1",
+      "dialect": "classical",
+      "sentence_count": 101,
+      "file": "texts/perseus_tlg0540.tlg014.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0540.tlg015.perseus-grc1.tb",
+      "title": "Lysias — Against Alcibiades 2",
+      "dialect": "classical",
+      "sentence_count": 17,
+      "file": "texts/perseus_tlg0540.tlg015.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0540.tlg023.perseus-grc1.tb",
+      "title": "Lysias — Against Pancleon",
+      "dialect": "classical",
+      "sentence_count": 46,
+      "file": "texts/perseus_tlg0540.tlg023.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0540.tlg001.perseus-grc1.tb",
+      "title": "Lysias — On the Murder of Eratosthenes",
+      "dialect": "classical",
+      "sentence_count": 134,
+      "file": "texts/perseus_tlg0540.tlg001.perseus-grc1.tb.json"
+    },
+    {
+      "id": "nt_mark",
+      "title": "Mark",
       "dialect": "koine",
-      "sentence_count": 245,
-      "file": "texts/first1k_tlg0557.tlg005.1st1K-grc1.json"
+      "sentence_count": 674,
+      "file": "texts/nt_mark.json"
+    },
+    {
+      "id": "nt_matt",
+      "title": "Matthew",
+      "dialect": "koine",
+      "sentence_count": 1068,
+      "file": "texts/nt_matt.json"
+    },
+    {
+      "id": "nt_phlm",
+      "title": "Philemon",
+      "dialect": "koine",
+      "sentence_count": 25,
+      "file": "texts/nt_phlm.json"
+    },
+    {
+      "id": "nt_phil",
+      "title": "Philippians",
+      "dialect": "koine",
+      "sentence_count": 104,
+      "file": "texts/nt_phil.json"
+    },
+    {
+      "id": "perseus_tlg0059.tlg001.perseus-grc1.tb",
+      "title": "Plato — Euthyphro",
+      "dialect": "classical",
+      "sentence_count": 426,
+      "file": "texts/perseus_tlg0059.tlg001.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0007.tlg015.perseus-grc1.tb",
+      "title": "Plutarch — Alcibiades",
+      "dialect": "classical",
+      "sentence_count": 431,
+      "file": "texts/perseus_tlg0007.tlg015.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0007.tlg004.perseus-grc1.tb",
+      "title": "Plutarch — Lycurgus",
+      "dialect": "classical",
+      "sentence_count": 434,
+      "file": "texts/perseus_tlg0007.tlg004.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0543.tlg001.perseus-grc1.tb",
+      "title": "Polybius — Histories",
+      "dialect": "classical",
+      "sentence_count": 1001,
+      "file": "texts/perseus_tlg0543.tlg001.perseus-grc1.tb.json"
+    },
+    {
+      "id": "first1k_tlg1622.tlg001.1st1K-grc1",
+      "title": "Polycarp — Epistula ad Philippenses",
+      "dialect": "koine",
+      "sentence_count": 115,
+      "file": "texts/first1k_tlg1622.tlg001.1st1K-grc1.json"
+    },
+    {
+      "id": "perseus_tlg0548.tlg001.perseus-grc1.1.1.1-1.4.1.tb",
+      "title": "Pseudo-Apollodorus — Bibliotheca (Book 1)",
+      "dialect": "classical",
+      "sentence_count": 51,
+      "file": "texts/perseus_tlg0548.tlg001.perseus-grc1.1.1.1-1.4.1.tb.json"
+    },
+    {
+      "id": "nt_rev",
+      "title": "Revelation",
+      "dialect": "koine",
+      "sentence_count": 405,
+      "file": "texts/nt_rev.json"
+    },
+    {
+      "id": "nt_rom",
+      "title": "Romans",
+      "dialect": "koine",
+      "sentence_count": 432,
+      "file": "texts/nt_rom.json"
+    },
+    {
+      "id": "first1k_tlg1419.tlg001.1st1K-grc1",
+      "title": "Shepherd of Hermas — The Shepherd of Hermas",
+      "dialect": "koine",
+      "sentence_count": 2263,
+      "file": "texts/first1k_tlg1419.tlg001.1st1K-grc1.json"
+    },
+    {
+      "id": "perseus_tlg0011.tlg003.perseus-grc1.tb",
+      "title": "Sophocles — Ajax",
+      "dialect": "classical",
+      "sentence_count": 785,
+      "file": "texts/perseus_tlg0011.tlg003.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0011.tlg002.perseus-grc2.tb",
+      "title": "Sophocles — Antigone",
+      "dialect": "classical",
+      "sentence_count": 687,
+      "file": "texts/perseus_tlg0011.tlg002.perseus-grc2.tb.json"
+    },
+    {
+      "id": "perseus_tlg0011.tlg005.perseus-grc2.tb",
+      "title": "Sophocles — Electra",
+      "dialect": "classical",
+      "sentence_count": 929,
+      "file": "texts/perseus_tlg0011.tlg005.perseus-grc2.tb.json"
+    },
+    {
+      "id": "perseus_tlg0011.tlg004.perseus-grc1.tb",
+      "title": "Sophocles — Oedipus Tyrannus",
+      "dialect": "classical",
+      "sentence_count": 931,
+      "file": "texts/perseus_tlg0011.tlg004.perseus-grc1.tb.json"
+    },
+    {
+      "id": "perseus_tlg0011.tlg001.perseus-grc2.tb",
+      "title": "Sophocles — Trachiniae",
+      "dialect": "classical",
+      "sentence_count": 669,
+      "file": "texts/perseus_tlg0011.tlg001.perseus-grc2.tb.json"
+    },
+    {
+      "id": "perseus_tlg0003.tlg001.perseus-grc1.1.tb",
+      "title": "Thucydides — History of the Peloponnesian War (Book 1)",
+      "dialect": "classical",
+      "sentence_count": 942,
+      "file": "texts/perseus_tlg0003.tlg001.perseus-grc1.1.tb.json"
+    },
+    {
+      "id": "nt_titus",
+      "title": "Titus",
+      "dialect": "koine",
+      "sentence_count": 46,
+      "file": "texts/nt_titus.json"
     }
   ]
 }
